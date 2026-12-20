@@ -10755,10 +10755,10 @@
         "action": "climate.set_temperature",
         "floorId": [],
         "areaId": [],
-        "deviceId": [
-            "9d3599d60b5c843e40ba37b785aaaf33"
+        "deviceId": [],
+        "entityId": [
+            "climate.upstairs_honeywell_upstairs_honeywell_climate"
         ],
-        "entityId": [],
         "labelId": [],
         "data": "{\"temperature\":{{global.upstairs_climate_cool_temp}}}",
         "dataType": "json",
@@ -10786,10 +10786,10 @@
         "action": "climate.set_temperature",
         "floorId": [],
         "areaId": [],
-        "deviceId": [
-            "9d3599d60b5c843e40ba37b785aaaf33"
+        "deviceId": [],
+        "entityId": [
+            "climate.upstairs_honeywell_upstairs_honeywell_climate"
         ],
-        "entityId": [],
         "labelId": [],
         "data": "{\"temperature\":{{global.upstairs_climate_heat_temp}}}",
         "dataType": "json",
