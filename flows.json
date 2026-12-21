@@ -9838,9 +9838,10 @@
                 "vt": "str"
             },
             {
-                "t": "eq",
-                "v": "Cool / Heat",
-                "vt": "str"
+                "t": "regex",
+                "v": "^(Auto|Cool / Heat)$",
+                "vt": "str",
+                "case": false
             },
             {
                 "t": "eq",
@@ -11065,8 +11066,8 @@
         "server": "fc3c38fd.04c728",
         "version": 3,
         "outputs": 2,
-        "halt_if": "Cool / Heat",
-        "halt_if_type": "str",
+        "halt_if": "^(Auto|Cool / Heat)$",
+        "halt_if_type": "re",
         "halt_if_compare": "is",
         "entity_id": "input_select.downstairs_mode",
         "state_type": "str",
@@ -11110,8 +11111,8 @@
         "server": "fc3c38fd.04c728",
         "version": 3,
         "outputs": 2,
-        "halt_if": "Cool / Heat",
-        "halt_if_type": "str",
+        "halt_if": "^(Auto|Cool / Heat)$",
+        "halt_if_type": "re",
         "halt_if_compare": "is",
         "entity_id": "input_select.downstairs_mode",
         "state_type": "str",
@@ -11976,9 +11977,10 @@
                 "vt": "str"
             },
             {
-                "t": "eq",
-                "v": "Cool / Heat",
-                "vt": "str"
+                "t": "regex",
+                "v": "^(Auto|Cool / Heat)$",
+                "vt": "str",
+                "case": false
             },
             {
                 "t": "eq",
@@ -12048,9 +12050,10 @@
                 "vt": "str"
             },
             {
-                "t": "eq",
-                "v": "Cool / Heat",
-                "vt": "str"
+                "t": "regex",
+                "v": "^(Auto|Cool / Heat)$",
+                "vt": "str",
+                "case": false
             },
             {
                 "t": "eq",
@@ -12090,9 +12093,10 @@
                 "vt": "str"
             },
             {
-                "t": "eq",
-                "v": "Cool / Heat",
-                "vt": "str"
+                "t": "regex",
+                "v": "^(Auto|Cool / Heat)$",
+                "vt": "str",
+                "case": false
             },
             {
                 "t": "eq",
@@ -21216,8 +21220,8 @@
         "server": "fc3c38fd.04c728",
         "version": 3,
         "outputs": 2,
-        "halt_if": "Cool / Heat",
-        "halt_if_type": "str",
+        "halt_if": "^(Auto|Cool / Heat)$",
+        "halt_if_type": "re",
         "halt_if_compare": "is",
         "entity_id": "input_select.downstairs_mode",
         "state_type": "str",
